@@ -1,1 +1,11 @@
-
+[
+  {
+    "id": "bookshop-1",
+    "title": "Campus Medical Books",
+    "subtitle": "10% off anatomy atlases for students",
+    "targetUrl": "https://example.com",
+    "imageUrl": "https://techafricanews.com/wp-content/uploads/2025/11/TNM-1.png",
+    "ctaLabel": "Visit",
+    "placements": ["courses", "home", "course_detail"]
+  }
+]
